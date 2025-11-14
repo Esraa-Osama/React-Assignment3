@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@font-face {
+  font-family: "PlaywritePL";
+  src: url("assets/webfonts/PlaywritePL-VariableFont_wght.ttf");
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("assets/webfonts/Rubik-VariableFont_wght.ttf");
+}
+
+@theme {
+  --font-logo: "PlaywritePL", sans-serif;
+  --font-primary: "Rubik", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-primary;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: bold;
+  }
+  h1 {
+    font-size: 1.875rem;
+  }
+  h2 {
+    @apply text-2xl;
+  }
+  h3 {
+    @apply text-xl;
+  }
+  h4 {
+    @apply text-lg;
+  }
+  h5 {
+    @apply text-base;
+  }
+  h6 {
+    @apply text-sm;
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .logo {
+    @apply font-logo;
+  }
+}
+
+.avatar * {
+  @apply size-full object-cover;
+}
